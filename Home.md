@@ -45,3 +45,14 @@ int main(){
 	}
 }
 ```
+# Menu Diving!  
+
+Takshaka has a "Mode" switch which, when enabled, puts the synthesizer into an alternate mode of operation, allowing access to secondary controls.  These are:  
+
+- Suboscillator waveform - adjust Rumble knob
+- Filter type - adjust Howl knob
+- Filter Poles - adjust the res knob
+- Drive distortion type - adjust the drive knob
+- Amp Envelope - adjust the A S and D+R knobs
+- LFO Waveform Select - adjust the Slither knob
+- DSP Effect type - adjust the "T" knob

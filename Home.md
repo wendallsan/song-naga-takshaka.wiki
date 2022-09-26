@@ -1,4 +1,4 @@
-## How to LOokUpTaBlEs!!!  
+## How use Lookup Tables  
 
 ### Test Case:  
 You've got a knob.  It produces a float with a range of [0.0...1.0].  
@@ -45,7 +45,7 @@ int main(){
 	}
 }
 ```
-# Menu Diving!  
+## Menu Diving!  
 
 Takshaka has a "Mode" switch which, when enabled, puts the synthesizer into an alternate mode of operation, allowing access to secondary controls.  These are:  
 
@@ -55,4 +55,17 @@ Takshaka has a "Mode" switch which, when enabled, puts the synthesizer into an a
 - Drive distortion type - adjust the drive knob
 - Amp Envelope - adjust the A S and D+R knobs
 - LFO Waveform Select - adjust the Slither knob
-- DSP Effect type - adjust the "T" knob
+- DSP Effect type - adjust the "T" knob  
+
+## Let's build a Filter!  
+
+My vision for the Takashaka Filter is to provide a filter that operates in several modes and with 1 to 4 poles.  I haven't found a class in the DaisySP library that will do this, although the Svf class provides a two-pole filter that outputs several modes.  So I'm going to try to develop a filter that will meet my needs!  
+
+A basic digital filter:  
+```
+A = A - K * A + I  
+^ A = accumulator content  
+        ^ K = leakage constant
+                ^ I = input sample  
+```  
+This statement is executed for each input sample and successive values of A are the output samples.  
